@@ -28,7 +28,7 @@
 			+ 붉은색 박스 영역 = (점 D까지 넓이 - 점 B까지 넓이 - 점 C까지 넓이) + 점 A까지 넓이
 			+ 점 A까지 넓이를 더하는 이유는 점 B, 점 C까지 넓이를 빼면서 점 A까지 넓이가 두 번 빠졌기 때문이다. 
 
-+ **Learning Algorithm Based on AdaBoost**.
++ **Learning Algorithm Based on AdaBoost**
 	- AdaBoost를 사용하여 중요 특징들을 선택하여 분류기를 구성.
 	- Supervised(지도학습) 사용
 	- Boost란?
@@ -40,8 +40,15 @@
 		+ 간단한(약한) 분류기들을 순차적으로 학습시킬 때, 먼저 학습된 분류기가 잘못 분류한 결과 정보를 다음 학습기에서 사용하여 이전 분류기의 단점을 보완하도록 함. 
 		
 		  즉, 오분류된 샘플의 가중치를 adaptive하게 바꾸며 잘못 분류되는 데이터에 더 집중해 학습을 하게 함.
+
 + **Cascade**
-	- 
-얼굴의 특징 :  눈, 눈썹, 코, 입, 귀, 얼굴 윤곽선 등
+	- first classifier의 positive한 결과(통과)는 second classifier에 높은 detection rate를 준다. 
+	- 만약 second classifier의 negative한 결과(불통)는 sub_window(분류기)를 바로 거부, 계속 반복한다.
+	- AdaBoost를 통해 훈련되었으며 false negative를 minimize 한다. (*false negative는 긍정 답이 부정으로 잘못 분류되는 것)
+
+
+얼굴에서 특징이 되는 부분: 눈, 미간, 코, 입술, 얼굴형 등
+
+Haar Cascades github: [https://github.com/opencv/opencv/tree/master/data/haarcascades](Haar Cascades github)
 
 이러한 정보는 사진에서 얼굴 영역을 찾거나 더 나아가 얼굴 인식 등을 할 수 있다.
