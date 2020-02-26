@@ -49,6 +49,10 @@
 
 얼굴에서 특징이 되는 부분: 눈, 미간, 코, 입술, 얼굴형 등
 
-Haar Cascades github: [https://github.com/opencv/opencv/tree/master/data/haarcascades](Haar Cascades github)
+Haar Cascades github: https://github.com/opencv/opencv/tree/master/data/haarcascades
 
-이러한 정보는 사진에서 얼굴 영역을 찾거나 더 나아가 얼굴 인식 등을 할 수 있다.
+[※아래를 참고하여 작성하였습니다.]
+1. Viola Paul, and Michael Jones. "Rapid object detection using a boosted cascade of simple features." Proceedings of the 2001 IEEE computer society conference on computer vision and pattern recognition. CVPR 2001. Vol. 1. IEEE, 2001.
+2. https://m.blog.naver.com/PostView.nhn?blogId=tlaja&logNo=220846007775&proxyReferer=https%3A%2F%2Fwww.google.com%2F
+3. https://webnautes.tistory.com/1352
+4. https://eehoeskrap.tistory.com/95
