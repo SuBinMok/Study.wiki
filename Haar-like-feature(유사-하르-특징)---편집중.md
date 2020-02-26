@@ -2,7 +2,7 @@
 
 ※ 공부중으로 정확하지 않을 수 있습니다. 
 
-정확한 정보는 "Viola, Paul, and Michael Jones. "Rapid object detection using a boosted cascade of simple features." Proceedings of the 2001 IEEE computer society conference on computer vision and pattern recognition. CVPR 2001. Vol. 1. IEEE, 2001."을 참고하시기 바랍니다.
+정확한 정보는 "Viola Paul, and Michael Jones. "Rapid object detection using a boosted cascade of simple features." Proceedings of the 2001 IEEE computer society conference on computer vision and pattern recognition. CVPR 2001. Vol. 1. IEEE, 2001."을 참고하시기 바랍니다.
 
 ***
 2001년 "Rapid object detection using a boosted cascade of simple features"에서 Paul Viola와 Michael Jones가 제안함.
@@ -31,8 +31,16 @@
 + Learning Algorithm Based on AdaBoost.
 	- AdaBoost를 사용하여 중요 특징들을 선택하여 분류기를 구성.
 	- Supervised(지도학습) 사용
+	- Boost란?
+		+ AdaBoost의 original form인 Boost는 simple한(또는 약하다고 불림) 학습 알고리즘의 분류 성능을 높이기 위해 사용됨.
+		+ 즉, 간단히 말하자면 약한 분류기가 여러 개가 되어 강한 분류기로 작동(parallel한 과정이 아닌 sequential한 과정)
+	- AdaBoost란?
+		+ Adaptive(적응적) + Boost
+		+ 간단한(약한) 분류기들이 상호보완 하도록 단계적(순차적)으로 학습
+		+ 간단한(약한) 분류기들을 순차적으로 학습시킬 때, 먼저 학습된 분류기가 잘못 분류한 결과 정보를 다음 학습기에서 사용하여 이전 분류기의 단점을 보완하도록 함. 
+		
+		  즉, 오분류된 샘플의 가중치를 adaptive하게 바꾸며 잘못 분류되는 데이터에 더 집중해 학습을 하게 함.
 
-약한 분류기가 여러 개가 되어 강한 분류기로 작동
 
 얼굴의 특징 :  눈, 눈썹, 코, 입, 귀, 얼굴 윤곽선 등
 
