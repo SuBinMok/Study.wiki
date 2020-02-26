@@ -16,12 +16,18 @@
 현재 google scholar에서 20298회 인용된 것으로 나옴.
 ***
 
-+ Integral Image
++ Integral Image(적분 영상)
 	- 새롭게 제안하는 방안이며 매우 빠르게 특징을 판단한다.
+	- intermediate representation for the image를 Integral Image로 부름.
+	- 특정 영역의 픽셀 값의 총합을 쉽게 구할 수 있다.
+	- ![https://kugistory.net/4](https://t1.daumcdn.net/cfile/tistory/1847B43D5054FF5D2B)
+	- ![https://kugistory.net/4](https://t1.daumcdn.net/cfile/tistory/181445415055036E23) 
+	- 왼쪽 원본 이미지의 주황 영역의 넓이 =  오른쪽 이미지의 (초록 영역끼리의 합 - 주황 영역끼리의 합)
+	- ![https://kugistory.net/4](https://t1.daumcdn.net/cfile/tistory/110B314850550A972B)
+	- ![https://kugistory.net/4](https://t1.daumcdn.net/cfile/tistory/171A2648505508D421)
 + Learning Algorithm Based on AdaBoost.
 	- AdaBoost를 사용하여 중요 특징들을 선택하여 분류기를 구성.
 	- Supervised(지도학습) 사용
-
 
 약한 분류기가 여러 개가 되어 강한 분류기로 작동
 
