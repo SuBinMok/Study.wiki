@@ -49,6 +49,11 @@
 
 얼굴에서 특징이 되는 부분: 눈, 미간, 코, 입술, 얼굴형 등
 
+
+Haar의 단점 : 얼굴 정면은 인식을 잘하나 얼굴이 좀 기울어지면 인식률이 떨어지고, 측면 얼굴을 잘 찾지 못함. 
+또한 눈을 찾고자 할 때 입이 잡히는 등 오류가 많음. 이러한 오류는 조건을 걸어 완화 시킬 수 있을 것 같음.
+
+
 [Haar Cascades github](https://github.com/opencv/opencv/tree/master/data/haarcascades)
 
 [※아래를 참고하여 작성하였습니다.]
