@@ -52,6 +52,7 @@
 
 Haar의 단점 : 얼굴 정면은 인식을 잘하나 얼굴이 좀 기울어지면 인식률이 떨어지고, 측면 얼굴을 잘 찾지 못함. 
 또한 눈을 찾고자 할 때 입이 잡히는 등 오류가 많음. 이러한 오류는 조건을 걸어 완화 시킬 수 있을 것 같음.
+그러나 gray 영상을 가지고 연산을 하기 때문에 기본적으로 빛의 세기에 약하다.
 
 
 [Haar Cascades github](https://github.com/opencv/opencv/tree/master/data/haarcascades)
