@@ -10,7 +10,7 @@
 3. 얼굴이 틀어진만큼 사진 rotation하기. (rotation image)
 
 ![from Adrian Rosebrock's post](https://www.pyimagesearch.com/wp-content/uploads/2017/04/facial_landmarks_68markup-768x619.jpg)
-
+[이미지 출처](https://www.pyimagesearch.com/2017/04/03/facial-landmarks-dlib-opencv-python/)
 * 1. 얼굴 영역 찾기.
 	- 얼굴 영역은 랜드마크를 이용해서 찾을 수 있다. 
 	- [Code](https://github.com/SuBinMok/Study/blob/master/face_landmarks.py)
