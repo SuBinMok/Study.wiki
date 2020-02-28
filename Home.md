@@ -7,7 +7,7 @@
 		  [유사 하르 기본 코드](https://github.com/SuBinMok/Study/blob/master/face_haar.py)
 		+ landmark [ 2020.02.27 ]
 		  [랜드마크 기본 코드](https://github.com/SuBinMok/Study/blob/master/face_landmarks.py)
-
+		+ Facial landmarks face alignment (use dlib)[ 2020.02.28 ]
 2. 통계
 
 3. 알고리즘
