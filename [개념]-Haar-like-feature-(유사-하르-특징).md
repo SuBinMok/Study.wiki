@@ -22,8 +22,11 @@
 	- 특정 영역의 픽셀 값의 총합을 쉽게 구할 수 있다.
 	- Integral Image 구하기
 		- ![https://en.wikipedia.org/wiki/Summed-area_table](https://wikimedia.org/api/rest_v1/media/math/render/svg/c0446cbb98b354c775cace4853a3aa0ba093ded6)
+[이미지 출처](https://en.wikipedia.org/wiki/Summed-area_table)
 		- ![https://en.wikipedia.org/wiki/Summed-area_table](https://upload.wikimedia.org/wikipedia/commons/5/58/Summed_area_table.png)
+[이미지 출처](https://en.wikipedia.org/wiki/Summed-area_table)
 		- ![https://en.wikipedia.org/wiki/Summed-area_table](https://wikimedia.org/api/rest_v1/media/math/render/svg/020c449d02ef8ad7a083ae5212f2890e20d43295)
+[이미지 출처](https://en.wikipedia.org/wiki/Summed-area_table)
 			+ 위 그림을 수식으로 표현함.
 			+ 붉은색 박스 영역 = (점 D까지 넓이 - 점 B까지 넓이 - 점 C까지 넓이) + 점 A까지 넓이
 			+ 점 A까지 넓이를 더하는 이유는 점 B, 점 C까지 넓이를 빼면서 점 A까지 넓이가 두 번 빠졌기 때문이다. 
