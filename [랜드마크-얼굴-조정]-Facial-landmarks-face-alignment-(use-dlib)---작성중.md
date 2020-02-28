@@ -11,10 +11,32 @@
 
 ![from Adrian Rosebrock's post](https://www.pyimagesearch.com/wp-content/uploads/2017/04/facial_landmarks_68markup-768x619.jpg)
 [이미지 출처](https://www.pyimagesearch.com/2017/04/03/facial-landmarks-dlib-opencv-python/)
+
 * 1. 얼굴 영역 찾기.
 	- 얼굴 영역은 랜드마크를 이용해서 찾을 수 있다. 
-	- [Code](https://github.com/SuBinMok/Study/blob/master/face_landmarks.py)
+	- [LandMark code](https://github.com/SuBinMok/Study/blob/master/face_landmarks.py)
 
+* 2. facial features 분석하기
+
+	- 나는 얼굴의 틀어진 정도를 눈 앞머리(40번, 43번), 코-수직(28번, 34번)을 각각 따로 만들어 제시하고자 함.
+	- 둘의 원리는 같음. 
+		- 눈 앞머리 영역을 이용한 경우
+			1. 40번과 43번의 x, y 좌표 값을 구한다.
+			2. 기준 점을 구한다. (40번의 점을 기준으로 구한다.)
+			3. 수평일 경우 40번과 43번의 x, y 좌표 값을 추측한다
+
+			  추측한 좌표 43번" : 43번은 40번의 x, 43번의 y
+			4. 40번-43번의 길이와 40번-43번"의 길이를 구한다.
+
+			  두 점 사이의 거리 공식 : √((x1 - x2)² + (y1 - y2)²)
+			5. 두 변의 길이를 알 때 각도를 구할 수 있다. 이를 이용해 각도를 구한다.
+			sinθ =  40번-43번"의 길이 / 40번-43번의 길이(이때 θ는 구하고자 하는 각도)
+
+* 3. 얼굴이 틀어진만큼 사진 rotation하기.
+
+	-디그리
+	-라디안
+	-
 
 ※참고※
 
