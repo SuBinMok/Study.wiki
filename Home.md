@@ -1,4 +1,4 @@
-# 공부 하는 중!
+# study plan
 1. 영상처리
 	* 얼굴 찾기(face detecting)
 		+ Haar like feature base[ 2020.02.26 ]
@@ -8,9 +8,6 @@
 		+ landmark [ 2020.02.27 ]
 		  [랜드마크 기본 코드](https://github.com/SuBinMok/Study/blob/master/face_landmarks.py)
 		+ Facial landmarks face alignment (use dlib)[ 2020.02.28 ]
-2. 통계
+2. Deep learning
 
-3. 알고리즘
-
-4. 계획
-	* march 2020 
+3. Speech
